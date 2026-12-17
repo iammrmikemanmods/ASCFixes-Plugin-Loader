@@ -1,0 +1,5 @@
+/work/
+/release/
+*.log
+*.user
+.vs/
