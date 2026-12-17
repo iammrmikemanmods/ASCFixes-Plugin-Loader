@@ -1,0 +1,4 @@
+LIBRARY version
+EXPORTS
+ VerInstallFileA=InstallA @12
+ VerInstallFileW=InstallW @13
